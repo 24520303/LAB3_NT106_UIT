@@ -1,0 +1,21 @@
+Tên phim: Mưa đỏ
+Số vé bán ra: 0
+Số vé tồn: 29
+Tỉ lệ vé bán ra: 0
+Doanh thu: 0
+Thứ hạng: 1
+
+Tên phim: Mai
+Số vé bán ra: 0
+Số vé tồn: 40
+Tỉ lệ vé bán ra: 0
+Doanh thu: 0
+Thứ hạng: 2
+
+Tên phim: Đào, phở và piano
+Số vé bán ra: 0
+Số vé tồn: 12
+Tỉ lệ vé bán ra: 0
+Doanh thu: 0
+Thứ hạng: 3
+
